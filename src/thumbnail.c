@@ -1,6 +1,11 @@
 #include <string.h>
 #include <unzip.h>
+
+#if defined(MagickLibVersion) && (MagickLibVersion >= 0x700)
 #include <wand/MagickWand.h>
+#else
+#include <MagickWand/MagickWand.h>
+#endif
 
 #include "cache.h"
 #include "thumbnail.h"
