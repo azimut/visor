@@ -26,6 +26,7 @@ A poor's man file explorer. But only for pdf (and similar) documents. Keyboard c
 - SDL2_ttf
 - MagickWand
 - minizip
+- LiberationMono-Regular.ttf
 
 ## Keybindings
 

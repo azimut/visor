@@ -11,7 +11,6 @@
 #define TITLE "visor"
 #define WIDTH 640
 #define HEIGHT 480
-#define FONTPATH "/usr/share/fonts/truetype/liberation/LiberationMono-Regular.ttf"
 #define FONTSIZE 35
 #define POS SDL_WINDOWPOS_UNDEFINED
 #define INIT_CAPACITY 10
