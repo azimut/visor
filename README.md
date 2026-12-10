@@ -28,6 +28,18 @@ A poor's man file explorer. But only for pdf (and similar) documents. Keyboard c
 - minizip
 - LiberationMono-Regular.ttf
 
+## Configuration
+
+Configure your xdg-open to pick your favorite document viewer.
+
+For example:
+
+``` shellsession
+xdg-mime default org.gnome.Evince.desktop application/pdf
+```
+
+Check for .desktop files on `/usr/share/applications/` or `~/.local/share/applications/`.
+
 ## Keybindings
 
 | **key** | **action** | **key** | **action** |
